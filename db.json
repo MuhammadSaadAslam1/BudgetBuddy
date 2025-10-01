@@ -1,0 +1,80 @@
+{
+  "users": [
+    {
+      "id": "1759232461106",
+      "email": "fa22-bse-154@cuilahore.edu.pk",
+      "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f"
+    },
+    {
+      "id": "1759302437270",
+      "email": "fa22-bse-178@cuilahore.edu.pk",
+      "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1759304809954",
+      "userId": "1759302437270",
+      "title": "Grocery",
+      "amount": 200,
+      "type": "expense",
+      "date": "2025-10-01"
+    },
+    {
+      "id": "1759304840041",
+      "userId": "1759302437270",
+      "title": "Salary",
+      "amount": 2200,
+      "type": "income",
+      "date": "2025-10-01"
+    },
+    {
+      "id": "1759304881887",
+      "userId": "1759302437270",
+      "title": "Insurance",
+      "amount": 150,
+      "type": "expense",
+      "date": "2025-10-01"
+    },
+    {
+      "id": "1759304904836",
+      "userId": "1759302437270",
+      "title": "Salary",
+      "amount": 2200,
+      "type": "expense",
+      "date": "2025-09-01"
+    },
+    {
+      "id": "579931d0-7698-403e-8f9e-b02e1b655c0d",
+      "userId": "1759302437270",
+      "title": "Salary",
+      "amount": 4999.95,
+      "type": "income",
+      "date": "2025-09-01"
+    },
+    {
+      "id": "7cacf10e-c572-46aa-8cd2-cca04e30b74e",
+      "userId": "1759302437270",
+      "title": "Fuel",
+      "amount": 700,
+      "type": "expense",
+      "date": "2025-10-01"
+    },
+    {
+      "id": "4a165439-e93a-4d5f-8749-4db84a4a2877",
+      "userId": "1759302437270",
+      "title": "University Fees",
+      "amount": 1200,
+      "type": "expense",
+      "date": "2025-10-01"
+    },
+    {
+      "id": "32085912-c21e-4d72-8a65-994cf9e39cee",
+      "userId": "1759302437270",
+      "title": "Rent",
+      "amount": 300,
+      "type": "expense",
+      "date": "2025-10-01"
+    }
+  ]
+}
